@@ -3,7 +3,7 @@ const FORM_URL =
   'https://docs.google.com/forms/d/e/1FAIpQLScJ-5nf2SwVLTWXwoysDFwEl81cNi-MbaI2PasTLT-mWlJBIw/viewform'
 
 // ISI dengan ID kolom "ID Pendaftaran" dari link pre-filled Google Form, contoh: 'entry.123456789'
-const ID_FIELD_ENTRY = 'entry.XXXXXXXXX'
+const ID_FIELD_ENTRY = 'entry.648327341'
 
 function getCookie(name: string): string {
   const m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'))
@@ -40,7 +40,7 @@ export function trackAndOpenRegistration(): void {
   data.set('ts', String(Math.floor(Date.now() / 1000)))
 
   const url = new URL(FORM_URL)
-  if (!ID_FIELD_ENTRY.includes('XXXX')) {
+  if (ID_FIELD_ENTRY) {
     url.searchParams.set('usp', 'pp_url')
     url.searchParams.set(ID_FIELD_ENTRY, data.toString())
   }
