@@ -2,7 +2,7 @@
   "_catatan": "Isi kurs provider yang tidak bisa di-scrape. Format: \"alias\": { \"rate\": 114.2, \"fee\": 500, \"feePct\": 0, \"updatedAt\": \"2026-11-24\" }. rate = IDR per 1 JPY, fee = biaya tetap (JPY), feePct = biaya persen (opsional). Rumus: diterima = (nominal - biaya) x rate. Kosong = tampil 'Cek kurs'. Data lebih dari 3 hari otomatis disembunyikan. Opsional: tiers = [[batas_atas_JPY, biaya_JPY], ...] untuk biaya bertingkat; max = batas kirim per transaksi (JPY).",
   "rates": {
     "brastel": {
-      "rate": 115,
+      "rate": 114.9,
       "tiers": [
         [
           10000,
@@ -34,13 +34,13 @@
       "updatedAt": "2026-11-30"
     },
     "remitly": {
-      "rate": 114.37,
+      "rate": 114.67,
       "fee": 100,
-      "note": "Promo pelanggan baru: ¥1 = Rp 115.07, bebas biaya (untuk ¥100.000 pertama)",
+      "note": "Promo pelanggan baru: ¥1 = Rp 115.36, bebas biaya (untuk ¥100.000 pertama)",
       "updatedAt": "2026-11-30"
     },
     "smiles": {
-      "rate": 115.1,
+      "rate": 115,
       "tiers": [
         [
           10000,
