@@ -17,22 +17,32 @@ function getFbc(): string {
   return fbclid ? `fb.1.${Date.now()}.${fbclid}` : ''
 }
 
+const TRACK_PARAMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid']
+
 export function trackAndOpenRegistration(): void {
   const eventId = `OUR${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`.toUpperCase()
-  const fbp = getCookie('_fbp')
-  const fbc = getFbc()
+  const qs = new URLSearchParams(window.location.search)
 
   if (window.fbq) {
-    // eventID dipakai untuk deduplikasi jika nanti ada Conversions API
-    window.fbq('track', 'Lead', {}, { eventID: eventId })
-    window.fbq('track', 'AddToCart', {}, { eventID: eventId + '-atc' })
+    // Hanya AddToCart di sini; Lead dikirim Apps Script via CAPI
+    window.fbq('track', 'AddToCart', {}, { eventID: eventId })
   }
+
+  // Semua data tracking digabung ke 1 kolom "ID Pendaftaran" (format query-string).
+  // Apps Script: pecah dengan split('&') lalu split('=') dan decodeURIComponent.
+  const data = new URLSearchParams()
+  data.set('eid', eventId)
+  data.set('fbp', getCookie('_fbp'))
+  data.set('fbc', getFbc())
+  TRACK_PARAMS.forEach((k) => qs.get(k) && data.set(k, qs.get(k) as string))
+  data.set('ua', navigator.userAgent)
+  data.set('url', window.location.origin + window.location.pathname)
+  data.set('ts', String(Math.floor(Date.now() / 1000)))
 
   const url = new URL(FORM_URL)
   if (!ID_FIELD_ENTRY.includes('XXXX')) {
     url.searchParams.set('usp', 'pp_url')
-    // Format: eventId|fbp|fbc  (pisahkan di Sheet dengan SPLIT)
-    url.searchParams.set(ID_FIELD_ENTRY, [eventId, fbp, fbc].join('|'))
+    url.searchParams.set(ID_FIELD_ENTRY, data.toString())
   }
   window.open(url.toString(), '_blank')
 }
