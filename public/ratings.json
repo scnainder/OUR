@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-30T01:59:47.390Z",
+  "updatedAt": "2026-12-01T09:26:21.434Z",
   "ratings": {
     "wise": {
       "ios": {
         "score": 4.68,
-        "count": 28482,
+        "count": 28503,
         "url": "https://apps.apple.com/jp/app/wise/id612261027?uo=4"
       },
       "play": {
         "score": 4.66,
-        "count": 2151794,
+        "count": 2153439,
         "url": "https://play.google.com/store/apps/details?id=com.transferwise.android"
       }
     },
     "remitly": {
       "ios": {
         "score": 4.73,
-        "count": 876,
+        "count": 881,
         "url": "https://apps.apple.com/jp/app/remitly-%E6%97%A5%E6%9C%AC%E3%81%8B%E3%82%89%E3%81%AE%E9%80%81%E9%87%91/id674258465?uo=4"
       },
       "play": {
         "score": 4.43,
-        "count": 1735747,
+        "count": 1736871,
         "url": "https://play.google.com/store/apps/details?id=com.remitly.androidapp"
       }
     },
@@ -33,7 +33,7 @@
       },
       "play": {
         "score": 4.56,
-        "count": 11127,
+        "count": 11133,
         "url": "https://play.google.com/store/apps/details?id=com.instarem.mobileapp"
       }
     },
@@ -52,36 +52,36 @@
     "western-union": {
       "ios": {
         "score": 4.28,
-        "count": 4551,
+        "count": 4558,
         "url": "https://apps.apple.com/jp/app/western-union-%E3%81%AE%E9%80%81%E9%87%91-%E6%97%A5%E6%9C%AC/id1437019338?uo=4"
       },
       "play": {
         "score": 4.38,
-        "count": 1292,
+        "count": 1293,
         "url": "https://play.google.com/store/apps/details?id=com.westernunion.moneytransferr3app.jp"
       }
     },
     "brastel": {
       "ios": {
-        "score": 3.83,
-        "count": 269,
+        "score": 3.82,
+        "count": 270,
         "url": "https://apps.apple.com/jp/app/%E3%83%96%E3%83%A9%E3%82%B9%E3%83%86%E3%83%AB%E3%83%AC%E3%83%9F%E3%83%83%E3%83%88-%E6%B5%B7%E5%A4%96%E9%80%81%E9%87%91/id1294541529?uo=4"
       },
       "play": {
         "score": 3.74,
-        "count": 1327,
+        "count": 1329,
         "url": "https://play.google.com/store/apps/details?id=com.brastelremit"
       }
     },
     "smiles": {
       "ios": {
-        "score": 4.69,
-        "count": 44485,
+        "score": 4.68,
+        "count": 44527,
         "url": "https://apps.apple.com/jp/app/smiles-mobile-remittance/id1238568245?uo=4"
       },
       "play": {
-        "score": 4.73,
-        "count": 10229,
+        "score": 4.72,
+        "count": 10241,
         "url": "https://play.google.com/store/apps/details?id=com.digitalwalletcorp.app.smiles"
       }
     },
@@ -112,19 +112,19 @@
       },
       "play": {
         "score": 4.08,
-        "count": 195619,
+        "count": 195730,
         "url": "https://play.google.com/store/apps/details?id=com.paysend.app"
       }
     },
     "payforex": {
       "ios": {
         "score": 4.71,
-        "count": 13583,
+        "count": 13590,
         "url": "https://apps.apple.com/jp/app/%E6%B5%B7%E5%A4%96%E9%80%81%E9%87%91-payforex/id1576337948?uo=4"
       },
       "play": {
         "score": 4.64,
-        "count": 6797,
+        "count": 6800,
         "url": "https://play.google.com/store/apps/details?id=net.payforex.mobile"
       }
     }
