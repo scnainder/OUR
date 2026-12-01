@@ -1,9 +1,11 @@
 'use client'
 
 import Link from 'next/link'
+import { trackAndOpenRegistration } from '@/lib/registrationLink'
 
 const REGISTRATION_LINK =
   'https://docs.google.com/forms/d/e/1FAIpQLSfPDGUgv7CMl2EYmjkyiTdEnBHYWwInQC0OFqywG7ZIR3z_2w/viewform'
+const ID_FIELD_ENTRY = 'entry.83041387'
 
 export default function LayananMakanan() {
   const coreDuties = [
@@ -259,6 +261,10 @@ export default function LayananMakanan() {
           <Link
             href={REGISTRATION_LINK}
             target="_blank"
+            onClick={(e) => {
+              e.preventDefault()
+              trackAndOpenRegistration(REGISTRATION_LINK, ID_FIELD_ENTRY)
+            }}
             className="inline-block px-10 py-4 bg-yellow-400 text-red-900 font-bold rounded-lg hover:bg-yellow-300 transition text-lg"
           >
             Daftar Sekarang →

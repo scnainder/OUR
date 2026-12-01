@@ -19,7 +19,10 @@ function getFbc(): string {
 
 const TRACK_PARAMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid']
 
-export function trackAndOpenRegistration(): void {
+export function trackAndOpenRegistration(
+  formUrl: string = FORM_URL,
+  idFieldEntry: string = ID_FIELD_ENTRY
+): void {
   const eventId = `OUR${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`.toUpperCase()
   const qs = new URLSearchParams(window.location.search)
 
@@ -39,10 +42,10 @@ export function trackAndOpenRegistration(): void {
   data.set('url', window.location.origin + window.location.pathname)
   data.set('ts', String(Math.floor(Date.now() / 1000)))
 
-  const url = new URL(FORM_URL)
-  if (ID_FIELD_ENTRY) {
+  const url = new URL(formUrl)
+  if (idFieldEntry) {
     url.searchParams.set('usp', 'pp_url')
-    url.searchParams.set(ID_FIELD_ENTRY, data.toString())
+    url.searchParams.set(idFieldEntry, data.toString())
   }
   window.open(url.toString(), '_blank')
 }
