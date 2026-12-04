@@ -31,13 +31,13 @@
       ],
       "max": 800000,
       "note": "Belum termasuk biaya transfer bank di Jepang ke rekening Brastel",
-      "updatedAt": "2026-12-04"
+      "updatedAt": "2026-12-05"
     },
     "remitly": {
-      "rate": 113.94,
+      "rate": 114.16,
       "fee": 100,
-      "note": "Promo pelanggan baru: ¥1 = Rp 114.63, bebas biaya (untuk ¥100.000 pertama)",
-      "updatedAt": "2026-12-04"
+      "note": "Promo pelanggan baru: ¥1 = Rp 114.86, bebas biaya (untuk ¥100.000 pertama)",
+      "updatedAt": "2026-12-05"
     },
     "smiles": {
       "rate": 114.3,
