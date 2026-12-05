@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:02:21.680Z",
+  "updatedAt": "2026-12-05T20:57:21.502Z",
   "chips": [
     50000,
     100000,
@@ -17,7 +17,7 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-05T17:02:21.679Z",
+      "asOf": "2026-12-05T20:57:21.501Z",
       "model": {
         "type": "points",
         "points": [
@@ -75,7 +75,7 @@
       "affiliateUrl": "https://www.remitly.com/",
       "info": null,
       "source": "manual",
-      "asOf": "2026-12-05T00:00:00.000Z",
+      "asOf": "2026-12-06T00:00:00.000Z",
       "model": {
         "type": "flat",
         "rate": 114.09,
@@ -93,7 +93,7 @@
       "affiliateUrl": "https://www.instarem.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-05T17:02:21.680Z",
+      "asOf": "2026-12-05T20:57:21.502Z",
       "model": {
         "type": "points",
         "points": [
@@ -169,7 +169,7 @@
       "affiliateUrl": "https://www.brastelremit.jp/",
       "info": null,
       "source": "manual",
-      "asOf": "2026-12-05T00:00:00.000Z",
+      "asOf": "2026-12-06T00:00:00.000Z",
       "model": {
         "type": "flat",
         "rate": 114.2,
@@ -212,7 +212,7 @@
       "affiliateUrl": "https://www.smileswallet.com/japan/",
       "info": null,
       "source": "manual",
-      "asOf": "2026-12-05T00:00:00.000Z",
+      "asOf": "2026-12-06T00:00:00.000Z",
       "model": {
         "type": "flat",
         "rate": 114.3,
