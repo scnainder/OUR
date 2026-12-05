@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:27:15.548Z",
+  "updatedAt": "2026-12-05T08:31:08.380Z",
   "chips": [
     50000,
     100000,
@@ -17,7 +17,7 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-05T07:27:15.548Z",
+      "asOf": "2026-12-05T08:31:08.379Z",
       "model": {
         "type": "points",
         "points": [
@@ -78,13 +78,13 @@
       "asOf": "2026-12-05T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 114.16,
+        "rate": 114.09,
         "fee": 100,
         "feePct": 0,
         "feeKnown": true,
         "tiers": null,
         "max": null,
-        "note": "Promo pelanggan baru: ¥1 = Rp 114.86, bebas biaya (untuk ¥100.000 pertama)"
+        "note": "Promo pelanggan baru: ¥1 = Rp 114.79, bebas biaya (untuk ¥100.000 pertama)"
       }
     },
     {
@@ -93,7 +93,7 @@
       "affiliateUrl": "https://www.instarem.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-05T07:27:15.548Z",
+      "asOf": "2026-12-05T08:31:08.380Z",
       "model": {
         "type": "points",
         "points": [
@@ -212,7 +212,7 @@
       "affiliateUrl": "https://www.smileswallet.com/japan/",
       "info": null,
       "source": "manual",
-      "asOf": "2026-12-04T00:00:00.000Z",
+      "asOf": "2026-12-05T00:00:00.000Z",
       "model": {
         "type": "flat",
         "rate": 114.3,

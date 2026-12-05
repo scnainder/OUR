@@ -34,9 +34,9 @@
       "updatedAt": "2026-12-05"
     },
     "remitly": {
-      "rate": 114.16,
+      "rate": 114.09,
       "fee": 100,
-      "note": "Promo pelanggan baru: ¥1 = Rp 114.86, bebas biaya (untuk ¥100.000 pertama)",
+      "note": "Promo pelanggan baru: ¥1 = Rp 114.79, bebas biaya (untuk ¥100.000 pertama)",
       "updatedAt": "2026-12-05"
     },
     "smiles": {
@@ -61,7 +61,7 @@
       ],
       "max": 1000000,
       "note": "Biaya & kurs kirim lewat Smiles (bukan jalur Ria)",
-      "updatedAt": "2026-12-04"
+      "updatedAt": "2026-12-05"
     }
   }
 }
