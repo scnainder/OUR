@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:16:35.078Z",
+  "updatedAt": "2026-12-06T13:14:40.002Z",
   "chips": [
     50000,
     100000,
@@ -17,7 +17,7 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-06T08:16:35.077Z",
+      "asOf": "2026-12-06T13:14:40.001Z",
       "model": {
         "type": "points",
         "points": [
@@ -93,7 +93,7 @@
       "affiliateUrl": "https://www.instarem.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-06T08:16:35.078Z",
+      "asOf": "2026-12-06T13:14:40.001Z",
       "model": {
         "type": "points",
         "points": [
