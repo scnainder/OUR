@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-06T01:45:50.116Z",
+  "updatedAt": "2026-12-07T01:56:12.635Z",
   "ratings": {
     "wise": {
       "ios": {
         "score": 4.68,
-        "count": 28608,
+        "count": 28619,
         "url": "https://apps.apple.com/jp/app/wise/id612261027?uo=4"
       },
       "play": {
         "score": 4.66,
-        "count": 2162333,
+        "count": 2163661,
         "url": "https://play.google.com/store/apps/details?id=com.transferwise.android"
       }
     },
     "remitly": {
       "ios": {
-        "score": 4.73,
-        "count": 900,
+        "score": 4.71,
+        "count": 910,
         "url": "https://apps.apple.com/jp/app/remitly-%E6%97%A5%E6%9C%AC%E3%81%8B%E3%82%89%E3%81%AE%E9%80%81%E9%87%91/id674258465?uo=4"
       },
       "play": {
         "score": 4.4,
-        "count": 1742882,
+        "count": 1744018,
         "url": "https://play.google.com/store/apps/details?id=com.remitly.androidapp"
       }
     },
@@ -39,8 +39,8 @@
     },
     "sbi-remit": {
       "ios": {
-        "score": 2.55,
-        "count": 66,
+        "score": 2.52,
+        "count": 67,
         "url": "https://apps.apple.com/jp/app/sbi-remit/id6755135538?uo=4"
       },
       "play": {
@@ -52,12 +52,12 @@
     "western-union": {
       "ios": {
         "score": 4.28,
-        "count": 4580,
+        "count": 4584,
         "url": "https://apps.apple.com/jp/app/western-union-%E3%81%AE%E9%80%81%E9%87%91-%E6%97%A5%E6%9C%AC/id1437019338?uo=4"
       },
       "play": {
-        "score": 4.37,
-        "count": 1295,
+        "score": 4.38,
+        "count": 1294,
         "url": "https://play.google.com/store/apps/details?id=com.westernunion.moneytransferr3app.jp"
       }
     },
@@ -76,12 +76,12 @@
     "smiles": {
       "ios": {
         "score": 4.68,
-        "count": 44774,
+        "count": 44798,
         "url": "https://apps.apple.com/jp/app/smiles-mobile-remittance/id1238568245?uo=4"
       },
       "play": {
         "score": 4.74,
-        "count": 10301,
+        "count": 10316,
         "url": "https://play.google.com/store/apps/details?id=com.digitalwalletcorp.app.smiles"
       }
     },
@@ -100,7 +100,7 @@
       },
       "play": {
         "score": 3.43,
-        "count": 841,
+        "count": 842,
         "url": "https://play.google.com/store/apps/details?id=jp.co.kyodai.KyodaiApp"
       }
     },
@@ -112,14 +112,14 @@
       },
       "play": {
         "score": 4.08,
-        "count": 196280,
+        "count": 196390,
         "url": "https://play.google.com/store/apps/details?id=com.paysend.app"
       }
     },
     "payforex": {
       "ios": {
         "score": 4.71,
-        "count": 13620,
+        "count": 13622,
         "url": "https://apps.apple.com/jp/app/%E6%B5%B7%E5%A4%96%E9%80%81%E9%87%91-payforex/id1576337948?uo=4"
       },
       "play": {
