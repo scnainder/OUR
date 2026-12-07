@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:17:31.934Z",
+  "updatedAt": "2026-12-07T09:01:03.273Z",
   "chips": [
     50000,
     100000,
@@ -17,53 +17,53 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-07T03:17:31.933Z",
+      "asOf": "2026-12-07T09:01:03.273Z",
       "model": {
         "type": "points",
         "points": [
           {
             "amount": 10000,
-            "rate": 114.362,
+            "rate": 114.485,
             "fee": 289
           },
           {
             "amount": 30000,
-            "rate": 114.362,
+            "rate": 114.485,
             "fee": 442
           },
           {
             "amount": 50000,
-            "rate": 114.362,
+            "rate": 114.485,
             "fee": 595
           },
           {
             "amount": 100000,
-            "rate": 114.362,
+            "rate": 114.485,
             "fee": 976
           },
           {
             "amount": 200000,
-            "rate": 114.362,
+            "rate": 114.485,
             "fee": 1741
           },
           {
             "amount": 300000,
-            "rate": 114.362,
+            "rate": 114.485,
             "fee": 2505
           },
           {
             "amount": 500000,
-            "rate": 114.362,
+            "rate": 114.514,
             "fee": 4034
           },
           {
             "amount": 1000000,
-            "rate": 114.362,
+            "rate": 114.514,
             "fee": 7853
           },
           {
             "amount": 2000000,
-            "rate": 114.362,
+            "rate": 114.514,
             "fee": 15494
           }
         ]
@@ -78,13 +78,13 @@
       "asOf": "2026-12-07T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 114.11,
+        "rate": 114.06,
         "fee": 100,
         "feePct": 0,
         "feeKnown": true,
         "tiers": null,
         "max": null,
-        "note": "Promo pelanggan baru: ¥1 = Rp 114.80, bebas biaya (untuk ¥100.000 pertama)"
+        "note": "Promo pelanggan baru: ¥1 = Rp 114.75, bebas biaya (untuk ¥100.000 pertama)"
       }
     },
     {
@@ -93,53 +93,53 @@
       "affiliateUrl": "https://www.instarem.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-07T03:17:31.933Z",
+      "asOf": "2026-12-07T09:01:03.273Z",
       "model": {
         "type": "points",
         "points": [
           {
             "amount": 10000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 30000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 50000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 100000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 200000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 300000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 500000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 1000000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           },
           {
             "amount": 2000000,
-            "rate": 113.4976346908,
+            "rate": 113.6814003342,
             "fee": 0
           }
         ]
@@ -172,7 +172,7 @@
       "asOf": "2026-12-07T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 114.2,
+        "rate": 114.3,
         "fee": 0,
         "feePct": 0,
         "feeKnown": true,
