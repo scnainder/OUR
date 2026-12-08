@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-07T01:56:12.635Z",
+  "updatedAt": "2026-12-08T06:47:17.175Z",
   "ratings": {
     "wise": {
       "ios": {
         "score": 4.68,
-        "count": 28619,
+        "count": 28633,
         "url": "https://apps.apple.com/jp/app/wise/id612261027?uo=4"
       },
       "play": {
         "score": 4.66,
-        "count": 2163661,
+        "count": 2164972,
         "url": "https://play.google.com/store/apps/details?id=com.transferwise.android"
       }
     },
     "remitly": {
       "ios": {
-        "score": 4.71,
-        "count": 910,
+        "score": 4.72,
+        "count": 915,
         "url": "https://apps.apple.com/jp/app/remitly-%E6%97%A5%E6%9C%AC%E3%81%8B%E3%82%89%E3%81%AE%E9%80%81%E9%87%91/id674258465?uo=4"
       },
       "play": {
         "score": 4.4,
-        "count": 1744018,
+        "count": 1744961,
         "url": "https://play.google.com/store/apps/details?id=com.remitly.androidapp"
       }
     },
@@ -33,19 +33,19 @@
       },
       "play": {
         "score": 4.56,
-        "count": 11141,
+        "count": 11143,
         "url": "https://play.google.com/store/apps/details?id=com.instarem.mobileapp"
       }
     },
     "sbi-remit": {
       "ios": {
-        "score": 2.52,
-        "count": 67,
+        "score": 2.56,
+        "count": 68,
         "url": "https://apps.apple.com/jp/app/sbi-remit/id6755135538?uo=4"
       },
       "play": {
         "score": 2.88,
-        "count": 244,
+        "count": 245,
         "url": "https://play.google.com/store/apps/details?id=jp.co.remit.sbiremit.renewal"
       }
     },
@@ -56,8 +56,8 @@
         "url": "https://apps.apple.com/jp/app/western-union-%E3%81%AE%E9%80%81%E9%87%91-%E6%97%A5%E6%9C%AC/id1437019338?uo=4"
       },
       "play": {
-        "score": 4.38,
-        "count": 1294,
+        "score": 4.39,
+        "count": 1296,
         "url": "https://play.google.com/store/apps/details?id=com.westernunion.moneytransferr3app.jp"
       }
     },
@@ -76,12 +76,12 @@
     "smiles": {
       "ios": {
         "score": 4.68,
-        "count": 44798,
+        "count": 44828,
         "url": "https://apps.apple.com/jp/app/smiles-mobile-remittance/id1238568245?uo=4"
       },
       "play": {
         "score": 4.74,
-        "count": 10316,
+        "count": 10335,
         "url": "https://play.google.com/store/apps/details?id=com.digitalwalletcorp.app.smiles"
       }
     },
@@ -94,8 +94,8 @@
     },
     "kyodai": {
       "ios": {
-        "score": 3.29,
-        "count": 199,
+        "score": 3.28,
+        "count": 200,
         "url": "https://apps.apple.com/jp/app/kyodai-remittance-%E6%9C%80%E7%9F%AD-%E5%8D%B3%E6%97%A5%E6%B5%B7%E5%A4%96%E9%80%81%E9%87%91/id1485912163?uo=4"
       },
       "play": {
@@ -112,14 +112,14 @@
       },
       "play": {
         "score": 4.08,
-        "count": 196390,
+        "count": 196477,
         "url": "https://play.google.com/store/apps/details?id=com.paysend.app"
       }
     },
     "payforex": {
       "ios": {
         "score": 4.71,
-        "count": 13622,
+        "count": 13625,
         "url": "https://apps.apple.com/jp/app/%E6%B5%B7%E5%A4%96%E9%80%81%E9%87%91-payforex/id1576337948?uo=4"
       },
       "play": {
