@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:46:42.765Z",
+  "updatedAt": "2026-12-08T16:31:38.423Z",
   "chips": [
     50000,
     100000,
@@ -9,7 +9,7 @@
   ],
   "minAmount": 10000,
   "maxAmount": 2000000,
-  "midMarket": 114.53,
+  "midMarket": 114.52,
   "providers": [
     {
       "alias": "wise",
@@ -17,53 +17,53 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-08T06:46:42.765Z",
+      "asOf": "2026-12-08T16:31:38.422Z",
       "model": {
         "type": "points",
         "points": [
           {
             "amount": 10000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 289
           },
           {
             "amount": 30000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 442
           },
           {
             "amount": 50000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 595
           },
           {
             "amount": 100000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 976
           },
           {
             "amount": 200000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 1741
           },
           {
             "amount": 300000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 2505
           },
           {
             "amount": 500000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 4034
           },
           {
             "amount": 1000000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 7853
           },
           {
             "amount": 2000000,
-            "rate": 114.569,
+            "rate": 114.441,
             "fee": 15494
           }
         ]
@@ -93,53 +93,53 @@
       "affiliateUrl": "https://www.instarem.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-08T06:46:42.765Z",
+      "asOf": "2026-12-08T16:31:38.423Z",
       "model": {
         "type": "points",
         "points": [
           {
             "amount": 10000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 30000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 50000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 100000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 200000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 300000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 500000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 1000000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           },
           {
             "amount": 2000000,
-            "rate": 113.7668265252,
+            "rate": 113.7201401185,
             "fee": 0
           }
         ]
