@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:52:53.528Z",
+  "updatedAt": "2026-12-11T15:52:41.907Z",
   "chips": [
     50000,
     100000,
@@ -9,7 +9,7 @@
   ],
   "minAmount": 10000,
   "maxAmount": 2000000,
-  "midMarket": 114.04,
+  "midMarket": 114.09,
   "providers": [
     {
       "alias": "wise",
@@ -17,53 +17,53 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-11T14:52:53.528Z",
+      "asOf": "2026-12-11T15:52:41.907Z",
       "model": {
         "type": "points",
         "points": [
           {
             "amount": 10000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 289
           },
           {
             "amount": 30000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 442
           },
           {
             "amount": 50000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 595
           },
           {
             "amount": 100000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 976
           },
           {
             "amount": 200000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 1741
           },
           {
             "amount": 300000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 2505
           },
           {
             "amount": 500000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 4034
           },
           {
             "amount": 1000000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 7853
           },
           {
             "amount": 2000000,
-            "rate": 114.116,
+            "rate": 114.086,
             "fee": 15494
           }
         ]
@@ -78,13 +78,13 @@
       "asOf": "2026-12-11T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 113.25,
+        "rate": 113.68,
         "fee": 100,
         "feePct": 0,
         "feeKnown": true,
         "tiers": null,
         "max": null,
-        "note": "Promo pelanggan baru: ¥1 = Rp 113.94, bebas biaya (untuk ¥100.000 pertama)"
+        "note": "Promo pelanggan baru: ¥1 = Rp 114.37, bebas biaya (untuk ¥100.000 pertama)"
       }
     },
     {
@@ -123,7 +123,7 @@
       "asOf": "2026-12-11T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 113.94,
+        "rate": 113.8,
         "fee": 0,
         "feePct": 0,
         "feeKnown": true,
@@ -166,7 +166,7 @@
       "asOf": "2026-12-11T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 114,
+        "rate": 113.85,
         "fee": 0,
         "feePct": 0,
         "feeKnown": true,
