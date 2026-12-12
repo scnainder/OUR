@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:52:41.907Z",
+  "updatedAt": "2026-12-12T07:36:47.644Z",
   "chips": [
     50000,
     100000,
@@ -17,53 +17,53 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-11T15:52:41.907Z",
+      "asOf": "2026-12-12T07:36:47.644Z",
       "model": {
         "type": "points",
         "points": [
           {
             "amount": 10000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 289
           },
           {
             "amount": 30000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 442
           },
           {
             "amount": 50000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 595
           },
           {
             "amount": 100000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 976
           },
           {
             "amount": 200000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 1741
           },
           {
             "amount": 300000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 2505
           },
           {
             "amount": 500000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 4034
           },
           {
             "amount": 1000000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 7853
           },
           {
             "amount": 2000000,
-            "rate": 114.086,
+            "rate": 114.064,
             "fee": 15494
           }
         ]
