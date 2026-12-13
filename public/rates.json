@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:41:35.068Z",
+  "updatedAt": "2026-12-13T13:10:25.459Z",
   "chips": [
     50000,
     100000,
@@ -17,7 +17,7 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-13T08:41:35.067Z",
+      "asOf": "2026-12-13T13:10:25.458Z",
       "model": {
         "type": "points",
         "points": [
