@@ -23,15 +23,17 @@
       "affiliateUrl": "https://www.instarem.com/",
       "iosId": 1190075959,
       "playId": "com.instarem.mobileapp",
-      "rateSource": "wise-api"
+      "rateSource": "wise-api",
+      "info": "Kurs otomatis sedang tidak tersedia (sumber data berhenti menampilkannya, situs resminya memblokir pembaca otomatis). Cek di aplikasi."
     },
     {
       "alias": "sbi-remit",
       "name": "SBI Remit",
-      "affiliateUrl": "https://www.sbiremit.co.jp/",
+      "affiliateUrl": "https://www.remit.co.jp/",
       "iosId": 6755135538,
       "playId": "jp.co.remit.sbiremit.renewal",
-      "rateSource": "wise-api"
+      "rateSource": "wise-api",
+      "info": "Kurs otomatis sedang tidak tersedia (sumber data berhenti menampilkannya, situs resminya memblokir pembaca otomatis). Cek di aplikasi."
     },
     {
       "alias": "western-union",
@@ -93,6 +95,14 @@
       "playId": "net.payforex.mobile",
       "rateSource": "manual",
       "info": "Biaya publik mulai ¥480 (rekening bank IDR), gratis untuk ¥600.000 ke atas. Kurs hanya terlihat setelah login."
+    },
+    {
+      "alias": "city-express",
+      "name": "City Express",
+      "affiliateUrl": "https://cityremit.com/en/",
+      "iosId": 1512891887,
+      "playId": "jp.co.Ctxpress.Eapplication.p00011a",
+      "rateSource": "manual"
     }
   ]
 }
