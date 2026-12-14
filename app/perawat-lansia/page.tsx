@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { trackAndOpenRegistration } from '@/lib/registrationLink'
 
 declare global {
   interface Window {
@@ -9,10 +10,9 @@ declare global {
 }
 
 export default function PerawatLansia() {
-  const handleCTAClick = () => {
-    if (typeof window !== 'undefined' && window.fbq) {
-      window.fbq('track', 'AddToCart')
-    }
+  const handleCTAClick = (e: React.MouseEvent) => {
+    e.preventDefault()
+    trackAndOpenRegistration()
   }
 
   return (
