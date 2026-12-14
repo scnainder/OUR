@@ -23,15 +23,17 @@
       "affiliateUrl": "https://www.instarem.com/",
       "iosId": 1190075959,
       "playId": "com.instarem.mobileapp",
-      "rateSource": "wise-api"
+      "rateSource": "wise-api",
+      "info": "Kurs otomatis sedang tidak tersedia (sumber data berhenti menampilkannya, situs resminya memblokir pembaca otomatis). Cek di aplikasi."
     },
     {
       "alias": "sbi-remit",
       "name": "SBI Remit",
-      "affiliateUrl": "https://www.sbiremit.co.jp/",
+      "affiliateUrl": "https://www.remit.co.jp/",
       "iosId": 6755135538,
       "playId": "jp.co.remit.sbiremit.renewal",
-      "rateSource": "wise-api"
+      "rateSource": "wise-api",
+      "info": "Kurs otomatis sedang tidak tersedia (sumber data berhenti menampilkannya, situs resminya memblokir pembaca otomatis). Cek di aplikasi."
     },
     {
       "alias": "western-union",
