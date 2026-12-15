@@ -7,7 +7,7 @@ export default function Requirements() {
     {
       category: 'Umum',
       items: [
-        { text: 'Pria atau Wanita', status: 'required' },
+        { text: 'Perawat Lansia: Diutamakan Perempuan | Layanan Makanan: Laki-Laki/Perempuan', status: 'required' },
         { text: 'Usia 17-28 tahun (wajib genap 18 tahun, maksimal 5 bulan pelatihan)', status: 'required' },
       ]
     },
