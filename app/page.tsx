@@ -20,7 +20,7 @@ export default function Gateway() {
   > = {
     lansia: {
       title: 'Perawat Lansia (KAIGO)',
-      subtitle: 'Batch 8 — mulai Februari 2027',
+      subtitle: 'Batch 8 — mulai 12 Februari 2027',
       color: 'blue',
       requirements: [
         'Usia 17-28 tahun (wajib genap 18 tahun)',
@@ -34,7 +34,7 @@ export default function Gateway() {
     },
     makanan: {
       title: 'Layanan Makanan',
-      subtitle: 'Batch 6 — mulai 9 Desember 2026',
+      subtitle: 'Batch 9 — mulai 12 Februari 2027',
       color: 'orange',
       requirements: [
         'Bersedia mengolah, mencicipi, dan memakan bahan non-halal',

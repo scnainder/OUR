@@ -29,7 +29,7 @@ export default function Program() {
                 Program ini sudah beroperasi di berbagai negara termasuk <strong>Indonesia, Filipina, Myanmar, Laos, Uzbekistan, dan India</strong> dengan total lebih dari <strong>9,357 siswa</strong> yang telah lulus dan bekerja di Jepang.
               </p>
               <p className="text-lg text-gray-700">
-                OUR Medan dimulai pada <strong>Februari 2027 (Batch 8)</strong> dan berlokasi di <strong>Universitas Sari Mutiara Indonesia</strong>.
+                OUR Medan dimulai pada <strong>12 Februari 2027 (Batch 8)</strong> dan berlokasi di <strong>Universitas Sari Mutiara Indonesia</strong>.
               </p>
             </div>
           </div>
@@ -129,7 +129,7 @@ export default function Program() {
                 <div className="space-y-4">
                   <div>
                     <p className="text-sm text-blue-200">Mulai Pelatihan</p>
-                    <p className="text-3xl font-bold">Februari 2027</p>
+                    <p className="text-3xl font-bold">12 Februari 2027</p>
                   </div>
                   <div>
                     <p className="text-sm text-blue-200">Durasi</p>

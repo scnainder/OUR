@@ -72,7 +72,7 @@ export default function LayananMakanan() {
           <p className="uppercase tracking-wide text-orange-200 font-semibold mb-2">OUR Blooming Academy</p>
           <h1 className="text-4xl md:text-5xl font-bold">Persyaratan Layanan Makanan</h1>
           <p className="text-xl text-orange-100 mt-4">
-            Program pelatihan bidang Layanan Makanan untuk bekerja di Jepang — Batch 6, pelatihan dimulai 9 Desember 2026
+            Program pelatihan bidang Layanan Makanan untuk bekerja di Jepang — Batch 9, pelatihan dimulai 12 Februari 2027
           </p>
           <img
             src="https://cdn.scalev.com/uploads/1794465972/-og6YVWP1iNJoCvHK2N0hQ/1794465972849-IMG_0248.jpeg"
@@ -246,7 +246,7 @@ export default function LayananMakanan() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto bg-orange-50 border-l-4 border-orange-600 p-6 rounded">
             <p className="text-orange-900 font-semibold mb-1">Jadwal Pelatihan</p>
-            <p className="text-orange-800">Batch 6 — Pelatihan dimulai 9 Desember 2026</p>
+            <p className="text-orange-800">Batch 9 — Pelatihan dimulai 12 Februari 2027</p>
           </div>
         </div>
       </section>
@@ -256,7 +256,7 @@ export default function LayananMakanan() {
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-6">Siap Mendaftar Bidang Layanan Makanan?</h2>
           <p className="text-xl text-orange-100 mb-8 max-w-2xl mx-auto">
-            Pastikan Anda memenuhi semua syarat di atas sebelum mengisi formulir pendaftaran Batch 6.
+            Pastikan Anda memenuhi semua syarat di atas sebelum mengisi formulir pendaftaran Batch 9.
           </p>
           <Link
             href={REGISTRATION_LINK}

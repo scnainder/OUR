@@ -189,7 +189,7 @@ export default function Registration() {
               },
               {
                 q: 'Apakah saya bisa mendaftar jika tinggal di luar Medan?',
-                a: 'Ya, Anda bisa mendaftar dari mana saja. Namun, Anda harus hadir untuk mengikuti pelatihan di Medan sesuai jadwal batch yang Anda pilih (Kaigo: Batch 8 mulai Februari 2027, Layanan Makanan: Batch 6 mulai 9 Desember 2026).'
+                a: 'Ya, Anda bisa mendaftar dari mana saja. Namun, Anda harus hadir untuk mengikuti pelatihan di Medan sesuai jadwal batch yang Anda pilih (Kaigo: Batch 8 mulai 12 Februari 2027, Layanan Makanan: Batch 9 mulai 12 Februari 2027).'
               },
               {
                 q: 'Apakah formulir bisa diisi berkali-kali?',
