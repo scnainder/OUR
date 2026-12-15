@@ -2,7 +2,7 @@
   "_catatan": "Isi kurs provider yang tidak bisa di-scrape. Format: \"alias\": { \"rate\": 114.2, \"fee\": 500, \"feePct\": 0, \"updatedAt\": \"2026-11-24\" }. rate = IDR per 1 JPY, fee = biaya tetap (JPY), feePct = biaya persen (opsional). Rumus: diterima = (nominal - biaya) x rate. Kosong = tampil 'Cek kurs'. Data lebih dari 3 hari otomatis disembunyikan. Opsional: tiers = [[batas_atas_JPY, biaya_JPY], ...] untuk biaya bertingkat; max = batas kirim per transaksi (JPY).",
   "rates": {
     "brastel": {
-      "rate": 113.85,
+      "rate": 113.69,
       "tiers": [
         [
           10000,
@@ -31,16 +31,16 @@
       ],
       "max": 800000,
       "note": "Belum termasuk biaya transfer bank di Jepang ke rekening Brastel",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-15"
     },
     "remitly": {
-      "rate": 113.39,
+      "rate": 113.14,
       "fee": 100,
-      "note": "Promo pelanggan baru: ¥1 = Rp 114.08, bebas biaya (untuk ¥100.000 pertama)",
-      "updatedAt": "2026-12-14"
+      "note": "Promo pelanggan baru: ¥1 = Rp 113.82, bebas biaya (untuk ¥100.000 pertama)",
+      "updatedAt": "2026-12-15"
     },
     "smiles": {
-      "rate": 113.85,
+      "rate": 113.8,
       "tiers": [
         [
           10000,
@@ -61,7 +61,7 @@
       ],
       "max": 1000000,
       "note": "Biaya & kurs kirim lewat Smiles (bukan jalur Ria)",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-15"
     },
     "city-express": {
       "rate": 114.75,
@@ -85,7 +85,7 @@
       ],
       "max": 1000000,
       "note": "Kurs indikatif (halaman City Express: diperbarui Nov 30, 2026, 12:44 PM JST); kurs final tampil di aplikasi",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-15"
     }
   }
 }
