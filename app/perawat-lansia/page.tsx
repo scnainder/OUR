@@ -30,7 +30,7 @@ export default function PerawatLansia() {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl">
             <div className="inline-block mb-6 px-4 py-2 bg-blue-400 rounded-full text-sm font-semibold">
-              🎓 BATCH 6 - Pendaftaran Dibuka
+              🎓 BATCH 8 - Mulai 12 Februari 2027
             </div>
 
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
