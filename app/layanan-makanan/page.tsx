@@ -27,6 +27,7 @@ export default function LayananMakanan() {
     {
       category: 'Umum',
       items: [
+        'Laki-Laki/Perempuan',
         'Usia 17-28 tahun (WAJIB genap 18 tahun pada bulan April 2027)',
         'Sehat jasmani dan rohani',
       ],

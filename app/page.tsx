@@ -23,6 +23,7 @@ export default function Gateway() {
       subtitle: 'Batch 8 — mulai 12 Februari 2027',
       color: 'blue',
       requirements: [
+        'Diutamakan Perempuan',
         'Usia 17-28 tahun (wajib genap 18 tahun)',
         'Minimal lulusan SMA/SMK/sederajat',
         'Sehat jasmani dan rohani',
@@ -40,6 +41,7 @@ export default function Gateway() {
         'Bersedia mengolah, mencicipi, dan memakan bahan non-halal',
         'Bersedia tidak berpuasa selama jam kerja',
         'Bersedia tidak menggunakan hijab saat bertugas',
+        'Laki-Laki/Perempuan',
         'Usia 17-28 tahun (wajib genap 18 tahun)',
         'Minimal lulusan SMA/SMK/sederajat',
         'Bersedia mengikuti pelatihan 7 bulan atau lebih',

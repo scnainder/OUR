@@ -292,7 +292,7 @@ export default function PerawatLansia() {
           <h2 className="text-4xl font-bold text-center mb-16">⭐ Syarat & Ketentuan (PALING PENTING)</h2>
           <div className="max-w-4xl mx-auto space-y-6">
             {[
-              { cat: 'Umum', items: ['Pria/Wanita', 'Usia 17-28 tahun (wajib genap 18 tahun)'] },
+              { cat: 'Umum', items: ['Diutamakan Perempuan', 'Usia 17-28 tahun (wajib genap 18 tahun)'] },
               { cat: 'Pendidikan', items: ['Minimal SMA/SMK/sederajat', 'Ijazah asli tidak ditahan/hilang'] },
               { cat: 'Status', items: ['TIDAK boleh sedang bekerja', 'TIDAK boleh memiliki status pendidikan aktif (kuliah, sekolah, online, cuti akademik)'] },
               { cat: 'Kesehatan', items: ['Sehat jasmani & rohani', 'TIDAK memiliki tato', 'TIDAK buta warna total/parsial'] },
