@@ -57,7 +57,7 @@ export default function LayananMakanan() {
       category: 'Komitmen & Izin',
       items: [
         'Diizinkan oleh orang tua/wali',
-        'Bersedia mengikuti pelatihan selama 7 bulan atau lebih',
+        'Bersedia mengikuti pelatihan selama 10 bulan atau lebih',
       ],
     },
   ]

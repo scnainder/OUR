@@ -43,11 +43,11 @@ export default function PerawatLansia() {
 
             <div className="grid grid-cols-3 gap-6 mt-16">
               <div className="text-center">
-                <div className="text-4xl font-bold mb-2">2 NOV</div>
+                <div className="text-4xl font-bold mb-2">12 FEB</div>
                 <p className="text-blue-100 text-sm md:text-base">Mulai Pelatihan</p>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold mb-2">7 Bulan</div>
+                <div className="text-4xl font-bold mb-2">10 Bulan</div>
                 <p className="text-blue-100 text-sm md:text-base">Durasi</p>
               </div>
               <div className="text-center">
@@ -296,7 +296,7 @@ export default function PerawatLansia() {
               { cat: 'Pendidikan', items: ['Minimal SMA/SMK/sederajat', 'Ijazah asli tidak ditahan/hilang'] },
               { cat: 'Status', items: ['TIDAK boleh sedang bekerja', 'TIDAK boleh memiliki status pendidikan aktif (kuliah, sekolah, online, cuti akademik)'] },
               { cat: 'Kesehatan', items: ['Sehat jasmani & rohani', 'TIDAK memiliki tato', 'TIDAK buta warna total/parsial'] },
-              { cat: 'Komitmen', items: ['Diizinkan orang tua/wali (tertulis)', 'Bersedia pelatihan 7 bulan atau lebih'] }
+              { cat: 'Komitmen', items: ['Diizinkan orang tua/wali (tertulis)', 'Bersedia pelatihan 10 bulan atau lebih'] }
             ].map((section, idx) => (
               <div key={idx} className="bg-white p-6 rounded-lg border-l-4 border-red-600 shadow">
                 <h3 className="text-lg font-bold text-red-600 mb-3">{section.cat}</h3>

@@ -37,7 +37,7 @@ export default function Requirements() {
       category: 'Komitmen & Izin',
       items: [
         { text: 'Diizinkan oleh orang tua/wali', status: 'required' },
-        { text: 'Bersedia mengikuti pelatihan selama 7 bulan atau lebih', status: 'required' },
+        { text: 'Bersedia mengikuti pelatihan selama 10 bulan atau lebih', status: 'required' },
       ]
     }
   ]
@@ -94,7 +94,7 @@ export default function Requirements() {
             <div className="space-y-4 text-gray-800">
               <div className="p-4 bg-white border-l-4 border-red-500 rounded">
                 <p className="font-semibold text-red-600 mb-2">Status Pendidikan</p>
-                <p>Anda TIDAK boleh sedang aktif mengikuti program pendidikan apapun, termasuk cuti akademik. Program ini membutuhkan komitmen penuh selama 7 bulan.</p>
+                <p>Anda TIDAK boleh sedang aktif mengikuti program pendidikan apapun, termasuk cuti akademik. Program ini membutuhkan komitmen penuh selama 10 bulan.</p>
               </div>
               <div className="p-4 bg-white border-l-4 border-red-500 rounded">
                 <p className="font-semibold text-red-600 mb-2">Izin Orang Tua</p>
@@ -159,7 +159,7 @@ export default function Requirements() {
               },
               {
                 q: 'Berapa lama durasi pelatihan?',
-                a: 'Durasi minimum 7 bulan. Anda harus bersedia mengikuti seluruh program tanpa putus.'
+                a: 'Durasi minimum 10 bulan. Anda harus bersedia mengikuti seluruh program tanpa putus.'
               }
             ].map((faq, idx) => (
               <div key={idx} className="bg-white p-6 rounded-lg border border-gray-200 shadow">

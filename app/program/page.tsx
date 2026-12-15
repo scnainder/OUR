@@ -133,7 +133,7 @@ export default function Program() {
                   </div>
                   <div>
                     <p className="text-sm text-blue-200">Durasi</p>
-                    <p className="text-3xl font-bold">±7 Bulan</p>
+                    <p className="text-3xl font-bold">±10 Bulan</p>
                   </div>
                   <div>
                     <p className="text-sm text-blue-200">Jam Belajar (Senin-Jumat)</p>
