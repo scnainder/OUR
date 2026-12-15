@@ -47,7 +47,7 @@ export default function PerawatLansiaJakarta() {
                 <p className="text-blue-100 text-sm md:text-base">Mulai Pelatihan</p>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold mb-2">7 Bulan</div>
+                <div className="text-4xl font-bold mb-2">10 Bulan</div>
                 <p className="text-blue-100 text-sm md:text-base">Durasi</p>
               </div>
               <div className="text-center">
@@ -300,7 +300,7 @@ export default function PerawatLansiaJakarta() {
               { cat: 'Pendidikan', items: ['Lulusan SMA/SMK/Paket C, Diploma, Sarjana (semua jurusan)', 'Ijazah asli pendidikan terakhir sudah terbit dan tidak sedang ditahan atau hilang'] },
               { cat: 'Status', items: ['TIDAK sedang bekerja', 'TIDAK memiliki status pendidikan aktif dalam bentuk apa pun (termasuk sekolah, pelatihan, kuliah online, maupun cuti akademik)'] },
               { cat: 'Kesehatan', items: ['Sehat jasmani & rohani', 'TIDAK memiliki tato', 'TIDAK buta warna total/parsial'] },
-              { cat: 'Komitmen', items: ['Diizinkan oleh orang tua/wali', 'Bersedia pelatihan 7 bulan atau lebih'] }
+              { cat: 'Komitmen', items: ['Diizinkan oleh orang tua/wali', 'Bersedia pelatihan 10 bulan atau lebih'] }
             ].map((section, idx) => (
               <div key={idx} className="bg-white p-6 rounded-lg border-l-4 border-red-600 shadow">
                 <h3 className="text-lg font-bold text-red-600 mb-3">{section.cat}</h3>

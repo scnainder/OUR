@@ -21,7 +21,7 @@ export default function Registration() {
       details: [
         'Baca semua informasi program di website ini',
         'Hubungi kami untuk pertanyaan melalui WhatsApp',
-        'Pastikan Anda siap berkomitmen 7 bulan'
+        'Pastikan Anda siap berkomitmen 10 bulan'
       ]
     },
     {
@@ -127,7 +127,7 @@ export default function Registration() {
                 'Saya memenuhi SEMUA persyaratan yang telah ditetapkan',
                 'Saya memiliki dokumen asli yang diperlukan (pas foto, KTP, ijazah)',
                 'Saya mendapat izin dari orang tua/wali untuk mengikuti program',
-                'Saya bersedia berkomitmen selama 7 bulan pelatihan',
+                'Saya bersedia berkomitmen selama 10 bulan pelatihan',
                 'Saya memahami bahwa akan bekerja di Jepang dalam kondisi berbeda dengan Indonesia',
                 'Saya siap dengan koneksi internet yang stabil untuk isi formulir',
                 'Saya telah menyiapkan nomor WhatsApp yang aktif untuk konfirmasi'
