@@ -53,6 +53,13 @@ export default function Gateway() {
   return (
     <main className="min-h-[calc(100vh-1px)] flex items-center bg-gradient-to-br from-slate-900 to-slate-800 py-16">
       <div className="container mx-auto px-4">
+        <img
+            src="https://cdn.scalev.com/uploads/1794465972/-og6YVWP1iNJoCvHK2N0hQ/1794465972849-IMG_0248.jpeg"
+            alt="Grand Opening OUR Blooming Academy"
+            width={543}
+            height={245}
+            className="mx-auto mb-10 w-full max-w-2xl rounded-xl shadow-xl border-4 border-white/30"
+          />
         <div className="text-center mb-12">
           <p className="uppercase tracking-wide text-slate-400 font-semibold mb-2">OUR Blooming Academy</p>
           <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">Pilih Bidang Pekerjaan Anda</h1>
