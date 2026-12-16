@@ -38,6 +38,7 @@ export default function Gateway() {
       subtitle: 'Batch 9 — mulai 12 Februari 2027',
       color: 'orange',
       requirements: [
+        'Bersedia menempuh pelatihan offline ke MEDAN',
         'Bersedia mengolah, mencicipi, dan memakan bahan non-halal',
         'Bersedia tidak berpuasa selama jam kerja',
         'Bersedia tidak menggunakan hijab saat bertugas',
