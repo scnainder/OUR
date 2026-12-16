@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:57:59.780Z",
+  "updatedAt": "2026-12-16T08:51:57.304Z",
   "chips": [
     50000,
     100000,
@@ -17,53 +17,53 @@
       "affiliateUrl": "https://wise.com/",
       "info": null,
       "source": "api",
-      "asOf": "2026-12-16T07:57:59.779Z",
+      "asOf": "2026-12-16T08:51:57.304Z",
       "model": {
         "type": "points",
         "points": [
           {
             "amount": 10000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 289
           },
           {
             "amount": 30000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 442
           },
           {
             "amount": 50000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 595
           },
           {
             "amount": 100000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 976
           },
           {
             "amount": 200000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 1741
           },
           {
             "amount": 300000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 2505
           },
           {
             "amount": 500000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 4034
           },
           {
             "amount": 1000000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 7853
           },
           {
             "amount": 2000000,
-            "rate": 113.484,
+            "rate": 113.496,
             "fee": 15494
           }
         ]
@@ -120,10 +120,10 @@
       "affiliateUrl": "https://www.brastelremit.jp/",
       "info": null,
       "source": "manual",
-      "asOf": "2026-12-15T00:00:00.000Z",
+      "asOf": "2026-12-16T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 113.69,
+        "rate": 113.6,
         "fee": 0,
         "feePct": 0,
         "feeKnown": true,
@@ -163,10 +163,10 @@
       "affiliateUrl": "https://www.smileswallet.com/japan/",
       "info": null,
       "source": "manual",
-      "asOf": "2026-12-15T00:00:00.000Z",
+      "asOf": "2026-12-16T00:00:00.000Z",
       "model": {
         "type": "flat",
-        "rate": 113.8,
+        "rate": 113.3,
         "fee": 0,
         "feePct": 0,
         "feeKnown": true,
@@ -234,7 +234,7 @@
       "affiliateUrl": "https://cityremit.com/en/",
       "info": null,
       "source": "manual",
-      "asOf": "2026-12-15T00:00:00.000Z",
+      "asOf": "2026-12-16T00:00:00.000Z",
       "model": {
         "type": "flat",
         "rate": 114.75,
