@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-15T15:00:02.246Z",
+  "updatedAt": "2026-12-16T09:14:07.530Z",
   "ratings": {
     "wise": {
       "ios": {
         "score": 4.68,
-        "count": 28763,
+        "count": 28764,
         "url": "https://apps.apple.com/jp/app/wise/id612261027?uo=4"
       },
       "play": {
         "score": 4.67,
-        "count": 2176095,
+        "count": 2177103,
         "url": "https://play.google.com/store/apps/details?id=com.transferwise.android"
       }
     },
@@ -20,8 +20,8 @@
         "url": "https://apps.apple.com/jp/app/remitly-%E6%97%A5%E6%9C%AC%E3%81%8B%E3%82%89%E3%81%AE%E9%80%81%E9%87%91/id674258465?uo=4"
       },
       "play": {
-        "score": 4.39,
-        "count": 1752668,
+        "score": 4.43,
+        "count": 1753460,
         "url": "https://play.google.com/store/apps/details?id=com.remitly.androidapp"
       }
     },
@@ -33,7 +33,7 @@
       },
       "play": {
         "score": 4.56,
-        "count": 11151,
+        "count": 11154,
         "url": "https://play.google.com/store/apps/details?id=com.instarem.mobileapp"
       }
     },
@@ -44,8 +44,8 @@
         "url": "https://apps.apple.com/jp/app/sbi-remit/id6755135538?uo=4"
       },
       "play": {
-        "score": 2.8,
-        "count": 253,
+        "score": 2.78,
+        "count": 256,
         "url": "https://play.google.com/store/apps/details?id=jp.co.remit.sbiremit.renewal"
       }
     },
@@ -81,7 +81,7 @@
       },
       "play": {
         "score": 4.74,
-        "count": 10436,
+        "count": 10446,
         "url": "https://play.google.com/store/apps/details?id=com.digitalwalletcorp.app.smiles"
       }
     },
@@ -100,7 +100,7 @@
       },
       "play": {
         "score": 3.42,
-        "count": 843,
+        "count": 844,
         "url": "https://play.google.com/store/apps/details?id=jp.co.kyodai.KyodaiApp"
       }
     },
@@ -112,7 +112,7 @@
       },
       "play": {
         "score": 4.08,
-        "count": 197475,
+        "count": 197579,
         "url": "https://play.google.com/store/apps/details?id=com.paysend.app"
       }
     },
@@ -124,7 +124,7 @@
       },
       "play": {
         "score": 4.65,
-        "count": 6819,
+        "count": 6820,
         "url": "https://play.google.com/store/apps/details?id=net.payforex.mobile"
       }
     },
