@@ -21,3 +21,4 @@ Baris pertama tiap file: `VERSI X.Y - <PEMBUAT>`.
 | 4.13 | Claude | `Versi_4.13_Claude.gs` | Script AKUN A: Meta CAPI kirim fbc, fbp, user agent, event_source_url, event_id dari kolom CI (介護 & LEOC). Dasar: 4.12 |
 | 4.14 | Claude | `Versi_4.14_Claude.gs` | Script AKUN A: sheet "Batch6（LEOC）" diganti nama menjadi "外食" (hanya nama sheet). Dasar: 4.13 |
 | 4.14 | Claude | `Versi_4.14_Claude_AKUN-B_SinkronKalender.gs` | Script AKUN B: sheet "Batch6（LEOC）" diganti nama menjadi "外食" (hanya nama sheet). Dasar: 4.7 |
+| 4.15 | Claude | `Versi_4.15_Claude.gs` | Script AKUN A: aturan provinsi "Luar Yuridiksi" dihapus hanya untuk 外食 (layanan makanan); 介護 tetap. Dasar: 4.14 |
