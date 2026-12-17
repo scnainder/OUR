@@ -31,13 +31,13 @@
       ],
       "max": 800000,
       "note": "Belum termasuk biaya transfer bank di Jepang ke rekening Brastel",
-      "updatedAt": "2026-12-17"
+      "updatedAt": "2026-12-18"
     },
     "remitly": {
-      "rate": 113.91,
+      "rate": 113.62,
       "fee": 100,
-      "note": "Promo pelanggan baru: ¥1 = Rp 114.60, bebas biaya (untuk ¥100.000 pertama)",
-      "updatedAt": "2026-12-17"
+      "note": "Promo pelanggan baru: ¥1 = Rp 114.31, bebas biaya (untuk ¥100.000 pertama)",
+      "updatedAt": "2026-12-18"
     },
     "smiles": {
       "rate": 113.5,
@@ -61,7 +61,7 @@
       ],
       "max": 1000000,
       "note": "Biaya & kurs kirim lewat Smiles (bukan jalur Ria)",
-      "updatedAt": "2026-12-17"
+      "updatedAt": "2026-12-18"
     },
     "city-express": {
       "rate": 114.75,
@@ -85,7 +85,7 @@
       ],
       "max": 1000000,
       "note": "Kurs indikatif (halaman City Express: diperbarui Nov 30, 2026, 12:44 PM JST); kurs final tampil di aplikasi",
-      "updatedAt": "2026-12-17"
+      "updatedAt": "2026-12-18"
     }
   }
 }
